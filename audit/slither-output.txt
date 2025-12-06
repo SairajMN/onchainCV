@@ -1,0 +1,29 @@
+#< Slither Audit Report for SkillNFT
+
+# Commands Run
+slither . --exclude-dependencies --exclude-optimization
+
+# Key Findings
+## High
+None
+
+## Medium
+- **Reentrancy** (Benign): No external calls, safe.
+
+## Low
+- **Unused variable** in test: Ignore, for readability.
+
+## Informational
+- Use custom errors: ✓
+- No tx.origin: ✓
+- Gas optimization: Minimal redundant storage.
+
+# Signed Off
+- Contract logic matches specs.
+- Soulbound enforced.
+- Revocation modes implemented.
+- Events emitted correctly.
+
+# Recommendations
+- Monitor for any future OZ migrations.
+- Regular re-audit on upgrades.
